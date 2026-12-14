@@ -1,0 +1,2905 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %lld min" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$lld min"
+          }
+        }
+      }
+    },
+    "%@ · Exam" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · Esame"
+          }
+        }
+      }
+    },
+    "%@ · Review · %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · Ripasso · %@"
+          }
+        }
+      }
+    },
+    "%@ · Study · %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · Studio · %@"
+          }
+        }
+      }
+    },
+    "%@ a day · half at weekends" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ al giorno · metà nel weekend"
+          }
+        }
+      }
+    },
+    "%@ could not be balanced and kept its plan." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non siamo riusciti a bilanciare %@: resta il piano di prima."
+          }
+        }
+      }
+    },
+    "%@ exam" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame di %@"
+          }
+        }
+      }
+    },
+    "%@ in total" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ in totale"
+          }
+        }
+      }
+    },
+    "%@ now use the free time left on each day, so some sessions moved or the plan got a few more days." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ora usano il tempo libero che resta: alcune sessioni sono state spostate o il piano dura qualche giorno in più."
+          }
+        }
+      }
+    },
+    "%@ of %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ di %@"
+          }
+        }
+      }
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@/%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@/%2$@"
+          }
+        }
+      }
+    },
+    "%@h" : {
+
+    },
+    "%lld" : {
+
+    },
+    "%lld days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld giorni"
+          }
+        }
+      }
+    },
+    "%lld Days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld giorni"
+          }
+        }
+      }
+    },
+    "%lld modules · %lld topics found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld moduli · %lld argomenti trovati"
+          }
+        }
+      }
+    },
+    "%lld pages · %lld chapters · tap the file to replace it" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pagine · %lld capitoli · tocca il file per sostituirlo"
+          }
+        }
+      }
+    },
+    "%lld pages · %lld chapters found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pagine · %lld capitoli trovati"
+          }
+        }
+      }
+    },
+    "%lld pages · tap the file to replace it" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pagine · tocca il file per sostituirlo"
+          }
+        }
+      }
+    },
+    "%lld pages / day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pagine al giorno"
+          }
+        }
+      }
+    },
+    "%lld pages found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pagine trovate"
+          }
+        }
+      }
+    },
+    "%lld slides · tap the file to replace it" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld slide · tocca il file per sostituirlo"
+          }
+        }
+      }
+    },
+    "%lld slides / day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld slide al giorno"
+          }
+        }
+      }
+    },
+    "%lld slides found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld slide trovate"
+          }
+        }
+      }
+    },
+    "%lld tasks / day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld attività al giorno"
+          }
+        }
+      }
+    },
+    "%lld topics / day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld argomenti al giorno"
+          }
+        }
+      }
+    },
+    "%lld topics found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld argomenti trovati"
+          }
+        }
+      }
+    },
+    "0" : {
+
+    },
+    "1 Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 giorno"
+          }
+        }
+      }
+    },
+    "2 to 7 review days right before the exam." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da 2 a 7 giorni di ripasso subito prima dell'esame."
+          }
+        }
+      }
+    },
+    "80%" : {
+
+    },
+    "All day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutto il giorno"
+          }
+        }
+      }
+    },
+    "All Saints' Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ognissanti"
+          }
+        }
+      }
+    },
+    "All set! Tap Continue and I'll create your plan." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutto pronto! Tocca Continua e creo il tuo piano."
+          }
+        }
+      }
+    },
+    "All tasks completed for today" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutte le attività di oggi completate"
+          }
+        }
+      }
+    },
+    "Almost there!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ci sei quasi!"
+          }
+        }
+      }
+    },
+    "Amazing!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fantastico!"
+          }
+        }
+      }
+    },
+    "Anello" : {
+
+    },
+    "Any exams?\nClick \"+\"" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai un esame?\nTocca \"+\""
+          }
+        }
+      }
+    },
+    "Armistice Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno dell'Armistizio"
+          }
+        }
+      }
+    },
+    "Ascension Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascensione"
+          }
+        }
+      }
+    },
+    "Assumption Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assunzione (Ferragosto)"
+          }
+        }
+      }
+    },
+    "At the end" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alla fine"
+          }
+        }
+      }
+    },
+    "Avg / day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Media al giorno"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indietro"
+          }
+        }
+      }
+    },
+    "Balancing\nyour days…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilancio\ni tuoi giorni…"
+          }
+        }
+      }
+    },
+    "Bastille Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presa della Bastiglia"
+          }
+        }
+      }
+    },
+    "Boxing Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Santo Stefano (Boxing Day)"
+          }
+        }
+      }
+    },
+    "Calendar access is off" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accesso al Calendario disattivato"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
+          }
+        }
+      }
+    },
+    "Change" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia"
+          }
+        }
+      }
+    },
+    "Chill" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chill"
+          }
+        }
+      }
+    },
+    "Choose a later exam date or less material." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli una data d'esame più lontana o meno materiale."
+          }
+        }
+      }
+    },
+    "choose a lighter Study Mode for your other exams" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "scegli una modalità più leggera per gli altri esami"
+          }
+        }
+      }
+    },
+    "Choose a more intense Study Mode, a later exam date or less material." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli una modalità più intensa, una data d'esame più lontana o meno materiale."
+          }
+        }
+      }
+    },
+    "Christmas Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Natale"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi"
+          }
+        }
+      }
+    },
+    "Color" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colore"
+          }
+        }
+      }
+    },
+    "Colori" : {
+
+    },
+    "Colour" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colore"
+          }
+        }
+      }
+    },
+    "Columbus Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Columbus Day"
+          }
+        }
+      }
+    },
+    "Completed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completato"
+          }
+        }
+      }
+    },
+    "Confirm" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conferma"
+          }
+        }
+      }
+    },
+    "Constitution Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno della Costituzione"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continua"
+          }
+        }
+      }
+    },
+    "Course syllabus" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programma del corso"
+          }
+        }
+      }
+    },
+    "Create a study plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea un piano di studio"
+          }
+        }
+      }
+    },
+    "Create your study plan!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea il tuo piano di studio!"
+          }
+        }
+      }
+    },
+    "Created with Apple Intelligence" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creato con Apple Intelligence"
+          }
+        }
+      }
+    },
+    "Customize rings" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalizza gli anelli"
+          }
+        }
+      }
+    },
+    "Customize Rings" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalizza gli anelli"
+          }
+        }
+      }
+    },
+    "Customize Rings: change your ring's colour, name and symbol whenever you want." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalizza gli anelli: cambia colore, nome e simbolo del tuo anello quando vuoi."
+          }
+        }
+      }
+    },
+    "Daily Schedule" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno per giorno"
+          }
+        }
+      }
+    },
+    "Daily study" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Studio giornaliero"
+          }
+        }
+      }
+    },
+    "Daily target to finish on time" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obiettivo giornaliero per finire in tempo"
+          }
+        }
+      }
+    },
+    "Date Exam" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data esame"
+          }
+        }
+      }
+    },
+    "Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno"
+          }
+        }
+      }
+    },
+    "Day %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno %lld"
+          }
+        }
+      }
+    },
+    "Day %lld starts on %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il giorno %lld inizia %@"
+          }
+        }
+      }
+    },
+    "Day %lld unlocks in %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno %lld disponibile tra %@"
+          }
+        }
+      }
+    },
+    "Days you're away" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorni in cui non ci sei"
+          }
+        }
+      }
+    },
+    "Days you're away, no studying on holidays and your plan in the iPhone calendar." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I giorni in cui non ci sei, niente studio nei festivi e il piano nel calendario dell'iPhone."
+          }
+        }
+      }
+    },
+    "Delete %@?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminare %@?"
+          }
+        }
+      }
+    },
+    "Delete Subject" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina materia"
+          }
+        }
+      }
+    },
+    "Distribution of hours" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come si distribuiscono le ore"
+          }
+        }
+      }
+    },
+    "Don't study on holidays" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non studiare nei festivi"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fatto"
+          }
+        }
+      }
+    },
+    "Early May Bank Holiday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festività di inizio maggio"
+          }
+        }
+      }
+    },
+    "Easter Monday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunedì dell'Angelo"
+          }
+        }
+      }
+    },
+    "Easter Sunday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasqua"
+          }
+        }
+      }
+    },
+    "Edit name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica nome"
+          }
+        }
+      }
+    },
+    "Edit your study plan!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica il tuo piano di studio!"
+          }
+        }
+      }
+    },
+    "Epiphany" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Epifania"
+          }
+        }
+      }
+    },
+    "Even at 8 hours a day there isn't time for everything before the exam: the plan covers the material that fits and the last %lld %@ stay out. A later exam date would let you study it all." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anche a 8 ore al giorno non c'è tempo per tutto prima dell'esame: il piano copre il materiale che ci sta e restano fuori gli ultimi %lld %@. Con una data d'esame più lontana potresti studiare tutto."
+          }
+        }
+      }
+    },
+    "Even studying up to 8 hours a day, this plan needs about %lld days, but only %lld are available (a study plan lasts at most 29 days)." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anche studiando 8 ore al giorno, per questo piano servono circa %lld giorni, ma ne hai solo %lld (un piano dura al massimo 29 giorni)."
+          }
+        }
+      }
+    },
+    "Exam" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame"
+          }
+        }
+      }
+    },
+    "Exam date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data esame"
+          }
+        }
+      }
+    },
+    "Exam day" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno dell'esame"
+          }
+        }
+      }
+    },
+    "Exam day! Good luck." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "È il giorno dell'esame! In bocca al lupo."
+          }
+        }
+      }
+    },
+    "Exam deadline" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scadenze degli esami"
+          }
+        }
+      }
+    },
+    "Exam done! Well done." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame fatto! Bravissimo."
+          }
+        }
+      }
+    },
+    "Exam Mode" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo di esame"
+          }
+        }
+      }
+    },
+    "Exam: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame: %@"
+          }
+        }
+      }
+    },
+    "Finished today's tasks? The next day unlocks after 12 hours. Can't wait? Tap Skip to unlock it right away: you can use it once a day." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai finito le task di oggi? Il giorno dopo si sblocca dopo 12 ore. Non vuoi aspettare? Tocca Salta per sbloccarlo subito: puoi usarlo una volta al giorno."
+          }
+        }
+      }
+    },
+    "First, write the subject's name and pick the exam date." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per prima cosa scrivi il nome della materia e scegli la data dell'esame."
+          }
+        }
+      }
+    },
+    "Focus" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus"
+          }
+        }
+      }
+    },
+    "Freeze Session" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metti in pausa"
+          }
+        }
+      }
+    },
+    "Freeze Session: can't study for a day or more? Freeze your progress so you won't lose it!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metti in pausa: non riesci a studiare per uno o più giorni? Blocca i tuoi progressi, così non li perderai!"
+          }
+        }
+      }
+    },
+    "German Unity Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno dell'Unità tedesca"
+          }
+        }
+      }
+    },
+    "Good Friday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Venerdì Santo"
+          }
+        }
+      }
+    },
+    "Good job!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ottimo lavoro!"
+          }
+        }
+      }
+    },
+    "Got it!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capito!"
+          }
+        }
+      }
+    },
+    "Hard" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hard"
+          }
+        }
+      }
+    },
+    "Helped by Apple Intelligence" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con l'aiuto di Apple Intelligence"
+          }
+        }
+      }
+    },
+    "Here you find what to study today, this week and this month." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qui trovi cosa studiare oggi, questa settimana e questo mese."
+          }
+        }
+      }
+    },
+    "Hi," : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao,"
+          }
+        }
+      }
+    },
+    "Hi,\nI'm Kappy!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao,\nio sono Kappy!"
+          }
+        }
+      }
+    },
+    "Hi, %@." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao, %@."
+          }
+        }
+      }
+    },
+    "Hi, Marco" : {
+
+    },
+    "Hi!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao!"
+          }
+        }
+      }
+    },
+    "Holiday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festivo"
+          }
+        }
+      }
+    },
+    "Hours" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ore"
+          }
+        }
+      }
+    },
+    "How long does it take you to study one hour of lecture of this subject?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quanto ci metti a studiare un'ora di lezione di questa materia?"
+          }
+        }
+      }
+    },
+    "How long does it take you to study one page of this subject?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quanto ci metti a studiare una pagina di questa materia?"
+          }
+        }
+      }
+    },
+    "How long does it take you to study one slide of this subject?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quanto ci metti a studiare una slide di questa materia?"
+          }
+        }
+      }
+    },
+    "How long does it take you to study one topic of this subject?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quanto ci metti a studiare un argomento di questa materia?"
+          }
+        }
+      }
+    },
+    "Icon" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icona"
+          }
+        }
+      }
+    },
+    "Icons" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icone"
+          }
+        }
+      }
+    },
+    "if you're faster, set about %lld min per %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "se sei più veloce, imposta circa %lld min per %@"
+          }
+        }
+      }
+    },
+    "Immaculate Conception" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immacolata Concezione"
+          }
+        }
+      }
+    },
+    "in %lld days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tra %lld giorni"
+          }
+        }
+      }
+    },
+    "Independence Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno dell'Indipendenza"
+          }
+        }
+      }
+    },
+    "It builds your plan around your pace, privately on your iPhone." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea il piano sul tuo ritmo, in modo privato, direttamente su iPhone."
+          }
+        }
+      }
+    },
+    "Its ring, study plan and progress will be deleted. This can't be undone." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'anello, il piano di studio e i progressi verranno eliminati. L'operazione non si può annullare."
+          }
+        }
+      }
+    },
+    "Juneteenth" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Juneteenth"
+          }
+        }
+      }
+    },
+    "Kappy is creating your plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kappy sta creando il tuo piano"
+          }
+        }
+      }
+    },
+    "Keep going!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continua così!"
+          }
+        }
+      }
+    },
+    "Labor Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festa del Lavoro (USA)"
+          }
+        }
+      }
+    },
+    "Labour Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festa dei Lavoratori"
+          }
+        }
+      }
+    },
+    "Last step: pick an icon and a colour for your ring." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultimo passo: scegli un'icona e un colore per il tuo anello."
+          }
+        }
+      }
+    },
+    "Last study day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultimo giorno di studio"
+          }
+        }
+      }
+    },
+    "less than 1 min" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "meno di 1 min"
+          }
+        }
+      }
+    },
+    "Let's create your first study plan together! Tap + up here." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creiamo insieme il tuo primo piano di studi! Tocca il + qui in alto."
+          }
+        }
+      }
+    },
+    "Liberation Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festa della Liberazione"
+          }
+        }
+      }
+    },
+    "Locked" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloccato"
+          }
+        }
+      }
+    },
+    "Martin Luther King Jr. Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Martin Luther King Day"
+          }
+        }
+      }
+    },
+    "Mascotte" : {
+
+    },
+    "Material" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Materiale"
+          }
+        }
+      }
+    },
+    "Max rings reached" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai raggiunto il massimo"
+          }
+        }
+      }
+    },
+    "Memorial Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memorial Day"
+          }
+        }
+      }
+    },
+    "Missed you!\nLet's start again?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ti aspettavo!\nRicominciamo?"
+          }
+        }
+      }
+    },
+    "Missed you! Let's start again" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ti aspettavo! Ricominciamo"
+          }
+        }
+      }
+    },
+    "Modify Session" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica sessione"
+          }
+        }
+      }
+    },
+    "Modify Session: change the session you set up before." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica sessione: cambia la sessione che hai impostato prima."
+          }
+        }
+      }
+    },
+    "Modify your study plan!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica il tuo piano di studio!"
+          }
+        }
+      }
+    },
+    "Month" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mese"
+          }
+        }
+      }
+    },
+    "More icons" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altre icone"
+          }
+        }
+      }
+    },
+    "move the exam to %@ or later" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sposta l'esame al %@ o dopo"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome"
+          }
+        }
+      }
+    },
+    "National Day of Spain" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festa nazionale spagnola"
+          }
+        }
+      }
+    },
+    "New Year's Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capodanno"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avanti"
+          }
+        }
+      }
+    },
+    "Next month" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mese successivo"
+          }
+        }
+      }
+    },
+    "Next week" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settimana successiva"
+          }
+        }
+      }
+    },
+    "Nice work!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bel lavoro!"
+          }
+        }
+      }
+    },
+    "No events" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun impegno"
+          }
+        }
+      }
+    },
+    "No study sessions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna sessione di studio"
+          }
+        }
+      }
+    },
+    "No subjects yet." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ancora nessuna materia."
+          }
+        }
+      }
+    },
+    "No tasks for today.\nEnjoy your break!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi niente attività.\nGoditi la pausa!"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuno"
+          }
+        }
+      }
+    },
+    "Not completed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non completato"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Once a week" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogni settimana"
+          }
+        }
+      }
+    },
+    "One review day every week (never on Sunday), plus up to 2 days before the exam." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un giorno di ripasso a settimana (mai di domenica), più fino a 2 giorni prima dell'esame."
+          }
+        }
+      }
+    },
+    "One topic per line" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un argomento per riga"
+          }
+        }
+      }
+    },
+    "Only one exam can be in Hard mode at a time: %@ is already Hard." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puoi avere un solo esame in modalità Hard alla volta: %@ è già in Hard."
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri Impostazioni"
+          }
+        }
+      }
+    },
+    "Opens your progress map" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apre la mappa dei progressi"
+          }
+        }
+      }
+    },
+    "Oral exam" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame orale"
+          }
+        }
+      }
+    },
+    "page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pagina"
+          }
+        }
+      }
+    },
+    "Page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina"
+          }
+        }
+      }
+    },
+    "Page count" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero di pagine"
+          }
+        }
+      }
+    },
+    "Page Number" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero di pagine"
+          }
+        }
+      }
+    },
+    "pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pagine"
+          }
+        }
+      }
+    },
+    "Pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagine"
+          }
+        }
+      }
+    },
+    "Part of each day is already planned for your other exams." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parte di ogni giornata è già dedicata agli altri esami."
+          }
+        }
+      }
+    },
+    "Paste your course syllabus or write the topics, one per line" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incolla il sillabus del corso o scrivi gli argomenti, uno per riga"
+          }
+        }
+      }
+    },
+    "PDF" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        }
+      }
+    },
+    "PDF or slides" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF o slide"
+          }
+        }
+      }
+    },
+    "Plan updated: holidays included" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piano aggiornato: si studia anche nei festivi"
+          }
+        }
+      }
+    },
+    "Plan updated: no study on holidays" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piano aggiornato: niente studio nei festivi"
+          }
+        }
+      }
+    },
+    "Plan updated. %@ still has sessions on holidays: moving them would make that plan unrealistic." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piano aggiornato. %@ ha ancora sessioni nei festivi: spostarle renderebbe quel piano non realistico."
+          }
+        }
+      }
+    },
+    "Plan your study" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pianifica lo studio"
+          }
+        }
+      }
+    },
+    "Planning\nyour days…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organizzo\ni tuoi giorni…"
+          }
+        }
+      }
+    },
+    "Presidents' Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presidents' Day"
+          }
+        }
+      }
+    },
+    "Preview" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anteprima"
+          }
+        }
+      }
+    },
+    "Previous month" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mese precedente"
+          }
+        }
+      }
+    },
+    "Previous week" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settimana precedente"
+          }
+        }
+      }
+    },
+    "Rebuild your study plan!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rifai il tuo piano di studio!"
+          }
+        }
+      }
+    },
+    "Republic Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festa della Repubblica"
+          }
+        }
+      }
+    },
+    "Review" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripasso"
+          }
+        }
+      }
+    },
+    "Review days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorni di ripasso"
+          }
+        }
+      }
+    },
+    "Review Your Plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ecco il tuo piano"
+          }
+        }
+      }
+    },
+    "Review: " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripasso: "
+          }
+        }
+      }
+    },
+    "Save Changes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva modifiche"
+          }
+        }
+      }
+    },
+    "Scroll down: here's the game! Tap the map." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scorri in basso: ecco il gioco! Tocca la mappa."
+          }
+        }
+      }
+    },
+    "Second Day of Christmas" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Santo Stefano"
+          }
+        }
+      }
+    },
+    "Select Icon" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli l'icona"
+          }
+        }
+      }
+    },
+    "Show my calendar events" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra i miei impegni"
+          }
+        }
+      }
+    },
+    "Shows the next day's tasks now" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra subito le attività del giorno dopo"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salta"
+          }
+        }
+      }
+    },
+    "Skip tour" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salta il tour"
+          }
+        }
+      }
+    },
+    "Slide" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slide"
+          }
+        }
+      }
+    },
+    "slides" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "slide"
+          }
+        }
+      }
+    },
+    "Slides" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slide"
+          }
+        }
+      }
+    },
+    "Spring Bank Holiday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festività di primavera"
+          }
+        }
+      }
+    },
+    "St. Stephen's Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Santo Stefano"
+          }
+        }
+      }
+    },
+    "Start Session" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riprendi"
+          }
+        }
+      }
+    },
+    "Streak paused: %lld days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serie in pausa: %lld giorni"
+          }
+        }
+      }
+    },
+    "Streak: %lld days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serie: %lld giorni"
+          }
+        }
+      }
+    },
+    "Study" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Studio"
+          }
+        }
+      }
+    },
+    "Study days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorni di studio"
+          }
+        }
+      }
+    },
+    "Study from" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo di materiale"
+          }
+        }
+      }
+    },
+    "Study Mode" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modalità di studio"
+          }
+        }
+      }
+    },
+    "Study Modes have not changed and completed tasks are kept." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le modalità di studio non cambiano e le attività completate restano."
+          }
+        }
+      }
+    },
+    "Study Plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piano di studio"
+          }
+        }
+      }
+    },
+    "Study sessions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessioni di studio"
+          }
+        }
+      }
+    },
+    "Subject Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome materia"
+          }
+        }
+      }
+    },
+    "Subject not found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Materia non trovata"
+          }
+        }
+      }
+    },
+    "Summary of subject" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riepilogo delle materie"
+          }
+        }
+      }
+    },
+    "Summer Bank Holiday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festività d'estate"
+          }
+        }
+      }
+    },
+    "Syllabus" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sillabus"
+          }
+        }
+      }
+    },
+    "Syllabus – one topic per line" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programma: un argomento per riga"
+          }
+        }
+      }
+    },
+    "Sync with iPhone calendar" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizza con Calendario"
+          }
+        }
+      }
+    },
+    "Synced with iPhone Calendar" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizzato con Calendario di iPhone"
+          }
+        }
+      }
+    },
+    "Tap the book up here to see the whole study plan you created." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tocca il libro qui in alto per vedere tutto il piano di studi che hai creato."
+          }
+        }
+      }
+    },
+    "Tap the days when you're busy or away: no study will be planned on those days." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tocca i giorni in cui sei impegnato o via: in quei giorni non programmeremo lo studio."
+          }
+        }
+      }
+    },
+    "Thanksgiving Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ringraziamento"
+          }
+        }
+      }
+    },
+    "The map is full screen now: I'll move forward day by day until your exam!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ora la mappa è a tutto schermo: avanzerò giorno dopo giorno fino al tuo esame!"
+          }
+        }
+      }
+    },
+    "The name can't be empty." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il nome non può essere vuoto."
+          }
+        }
+      }
+    },
+    "There aren't enough days at the %@ pace: you'll study about %@ on weekdays instead of %@, never more than 8 hours a day with your other exams." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con il ritmo %@ i giorni non bastano: nei giorni feriali studierai circa %@ invece di %@, senza mai superare le 8 ore al giorno con gli altri esami."
+          }
+        }
+      }
+    },
+    "There is nothing to study yet." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non c'è ancora niente da studiare."
+          }
+        }
+      }
+    },
+    "This flame is your streak: every day you open iPlan it grows!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questa fiamma è la tua streak: ogni giorno che apri iPlan cresce!"
+          }
+        }
+      }
+    },
+    "This is your ring: it fills up as you study. Tap it to see your tasks." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo è il tuo anello: si riempie mentre studi. Toccalo per vedere le tue task."
+          }
+        }
+      }
+    },
+    "This subject is frozen. Press Start session to edit it again." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questa materia è in pausa. Premi Riprendi per modificarla."
+          }
+        }
+      }
+    },
+    "To add your study plan to the iPhone calendar, allow full access to Calendars in Settings." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per aggiungere il piano al calendario di iPhone, consenti l'accesso completo a Calendari nelle Impostazioni."
+          }
+        }
+      }
+    },
+    "To fit everything before the exam, the plan gives about %@ per %@ instead of %@." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per far stare tutto prima dell'esame, il piano dà circa %@ per %@ invece di %@."
+          }
+        }
+      }
+    },
+    "To keep your study under 8 hours a day, your exams have been balanced. %@ comes first because its exam is the closest." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per non superare le 8 ore di studio al giorno abbiamo bilanciato i tuoi esami. %@ ha la precedenza perché è l'esame più vicino."
+          }
+        }
+      }
+    },
+    "To make it realistic:" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per renderlo realistico:"
+          }
+        }
+      }
+    },
+    "Today" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi"
+          }
+        }
+      }
+    },
+    "Today, completed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi, completato"
+          }
+        }
+      }
+    },
+    "Tomorrow" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Domani"
+          }
+        }
+      }
+    },
+    "topic" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "argomento"
+          }
+        }
+      }
+    },
+    "Topic" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Argomento"
+          }
+        }
+      }
+    },
+    "topics" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "argomenti"
+          }
+        }
+      }
+    },
+    "Turn every exam into a clear day-by-day plan and get better organized." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trasforma ogni esame in un piano chiaro giorno per giorno e organizzati meglio."
+          }
+        }
+      }
+    },
+    "Unrealistic plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piano non realistico"
+          }
+        }
+      }
+    },
+    "Up to %@ a day · half at weekends" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fino a %@ al giorno · metà nel weekend"
+          }
+        }
+      }
+    },
+    "Update" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiorna"
+          }
+        }
+      }
+    },
+    "Upload your file in .pdf" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carica un file .pdf"
+          }
+        }
+      }
+    },
+    "User" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "User"
+          }
+        }
+      }
+    },
+    "Veterans Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorno dei Veterani"
+          }
+        }
+      }
+    },
+    "Victory in Europe Day" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festa della Vittoria"
+          }
+        }
+      }
+    },
+    "We'll use it to personalize the app. It stays on your iPhone." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serve a personalizzare l'app e resta solo sul tuo iPhone."
+          }
+        }
+      }
+    },
+    "We're balancing your plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stiamo bilanciando il tuo piano"
+          }
+        }
+      }
+    },
+    "Week" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settimana"
+          }
+        }
+      }
+    },
+    "Week %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settimana %lld"
+          }
+        }
+      }
+    },
+    "Welcome to" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benvenuto su"
+          }
+        }
+      }
+    },
+    "What do you study from? Pages, chapters or a PDF: I'll split it into days. Then tell me how long one page takes you." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da cosa studi? Pagine, capitoli o un PDF: lo divido io nei giorni. Poi dimmi quanto ci metti per una pagina."
+          }
+        }
+      }
+    },
+    "Whit Monday" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lunedì di Pentecoste"
+          }
+        }
+      }
+    },
+    "Would you like to add your name?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ti va di inserire il tuo nome?"
+          }
+        }
+      }
+    },
+    "Written exam" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame scritto"
+          }
+        }
+      }
+    },
+    "Written or oral exam, how hard to study and how you like to review." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esame scritto o orale, quanto intensamente studiare e come preferisci ripassare."
+          }
+        }
+      }
+    },
+    "You can follow up to %lld exams at the same time." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puoi seguire fino a %lld esami contemporaneamente."
+          }
+        }
+      }
+    },
+    "You did it!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce l'hai fatta!"
+          }
+        }
+      }
+    },
+    "You finished your study plan for %@. Now you're ready for the exam!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai finito il piano di studi di %@. Ora sei pronto per l'esame!"
+          }
+        }
+      }
+    },
+    "You have completed your study plan!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai completato il tuo piano di studio!"
+          }
+        }
+      }
+    },
+    "You have completed your study plan! Use the days before the exam to repeat freely." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai completato il piano di studio! Usa i giorni prima dell'esame per ripassare come preferisci."
+          }
+        }
+      }
+    },
+    "You're away" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non ci sei"
+          }
+        }
+      }
+    },
+    "You're away: no study planned" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei via: niente studio in programma"
+          }
+        }
+      }
+    },
+    "You're on a roll!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei inarrestabile!"
+          }
+        }
+      }
+    },
+    "You've been away for a week: your plan will be rebuilt from today." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei stato via per una settimana: rifaremo il piano a partire da oggi."
+          }
+        }
+      }
+    },
+    "Your events" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I tuoi impegni"
+          }
+        }
+      }
+    },
+    "Your name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il tuo nome"
+          }
+        }
+      }
+    },
+    "Your plans were balanced" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbiamo bilanciato i tuoi piani"
+          }
+        }
+      }
+    },
+    "Your Progress" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I tuoi progressi"
+          }
+        }
+      }
+    },
+    "Your Progress: day %lld of %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I tuoi progressi: giorno %lld di %lld"
+          }
+        }
+      }
+    },
+    "Your study days and exams appear in your calendar, around your commitments." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giorni di studio ed esami finiscono nel tuo calendario, tra un impegno e l'altro."
+          }
+        }
+      }
+    },
+    "Your Study Plan" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il tuo piano di studio"
+          }
+        }
+      }
+    },
+    "Your study plan starts on %@.\nUntil then, enjoy your free days!" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il tuo piano inizia %@.\nFino ad allora goditi i giorni liberi!"
+          }
+        }
+      }
+    },
+    "Your study starts on %@: until then you're free." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si comincia %@: fino ad allora sei libero."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

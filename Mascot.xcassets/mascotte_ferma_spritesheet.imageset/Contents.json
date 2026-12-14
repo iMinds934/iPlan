@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "mascotte_ferma_spritesheet.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
